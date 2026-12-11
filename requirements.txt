@@ -1,0 +1,6 @@
+# Production asyncio server (meets the p99 < 5 ms query budget).
+aiohttp>=3.9
+# Optional threaded WSGI front-end and process manager; the stdlib server
+# in device_agent/api.py needs nothing beyond the Python standard library.
+waitress>=3.0
+gunicorn>=22.0

@@ -1,0 +1,10 @@
+name = "HandleProof"
+version = "0.1.0"
+defaultTargets = ["handleproof"]
+
+[[lean_lib]]
+name = "HandleProof"
+
+[[lean_exe]]
+name = "handleproof"
+root = "Main"
